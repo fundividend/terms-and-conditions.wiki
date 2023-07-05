@@ -4,6 +4,7 @@ Here are the terms and conditions for NFT Fundividend holders. Please carefully 
 2. Ensure that your NFT is always stored in a wallet on the Polygon network.
 
 3. Dividends will be distributed at the beginning of each quarter as follows:
+
 • Q1: January 1st - March 31st
 • Q2: April 1st - June 30th
 • Q3: July 1st - September 30th
@@ -13,6 +14,7 @@ Here are the terms and conditions for NFT Fundividend holders. Please carefully 
 5. During the dividend recording and distribution period, please refrain from making any NFT transactions. If transactions are made, we will not be held responsible for the non-delivery of dividends to NFT holders.
 
 6. Considering the increasing inflation rate, the amount of dividend given will increase by 2% every January 1st. Example:
+
 • 2023 Quarterly Dividend: 30-150 USDT
 • 2024 Quarterly Dividend: 30.6-153 USDT (+2%)
 • 2025 Quarterly Dividend: 31.21-153.5 USDT (+2%)
